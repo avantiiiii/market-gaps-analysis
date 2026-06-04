@@ -51,4 +51,5 @@ Execute the analytical groupings and render the strategic scatter matrix:
 python market_analysis.py
 ```
 📊 Analytical Output Preview
+
 The pipeline exports a high-resolution scatter plot (market_gap_analysis.png). Restaurants falling into the Top-Left Quadrant (Above the High Demand Threshold and to the left of the Low Competition Cap) represent the exact coordinates where a new culinary venture has the highest probability of immediate financial traction.
