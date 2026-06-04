@@ -1,0 +1,501 @@
+Restaurant_ID,Name,Locality,Cuisine,Rating,Reviews_Count,Cost_For_Two,Online_Order
+RES_001,Eats & Treats 1,Noida Extension,North Indian,2.8,150,450,Yes
+RES_002,Eats & Treats 2,Sector 62,Continental/Café,4.4,529,779,Yes
+RES_003,Eats & Treats 3,Sector 76,Mughlai,2.9,57,423,Yes
+RES_004,Eats & Treats 4,Sector 76,Healthy/Salads,2.8,111,933,No
+RES_005,Eats & Treats 5,Sector 62,Mughlai,3.8,13,977,Yes
+RES_006,Eats & Treats 6,Noida Extension,Mughlai,3.4,89,420,No
+RES_007,Eats & Treats 7,Sector 18,North Indian,3.4,193,1067,No
+RES_008,Eats & Treats 8,Sector 76,South Indian,4.2,383,670,Yes
+RES_009,Eats & Treats 9,Sector 50,North Indian,3.7,331,833,No
+RES_010,Eats & Treats 10,Sector 76,Chinese,4.0,33,877,Yes
+RES_011,Eats & Treats 11,Sector 137,North Indian,4.3,61,589,No
+RES_012,Eats & Treats 12,Sector 50,Continental/Café,4.2,93,579,No
+RES_013,Eats & Treats 13,Sector 62,Continental/Café,4.4,499,831,Yes
+RES_014,Eats & Treats 14,Sector 76,Continental/Café,3.1,383,450,Yes
+RES_015,Eats & Treats 15,Sector 50,Mughlai,3.3,337,904,Yes
+RES_016,Eats & Treats 16,Noida Extension,South Indian,4.2,38,434,Yes
+RES_017,Eats & Treats 17,Sector 137,Mughlai,3.3,118,1135,No
+RES_018,Eats & Treats 18,Sector 62,Continental/Café,4.5,479,734,Yes
+RES_019,Eats & Treats 19,Sector 137,Chinese,3.2,297,751,No
+RES_020,Eats & Treats 20,Noida Extension,Healthy/Salads,3.5,308,608,No
+RES_021,Eats & Treats 21,Sector 62,Chinese,3.7,56,973,Yes
+RES_022,Eats & Treats 22,Sector 18,Chinese,3.9,358,632,Yes
+RES_023,Eats & Treats 23,Sector 50,Mughlai,3.8,249,741,No
+RES_024,Eats & Treats 24,Sector 76,Desserts,4.4,358,938,Yes
+RES_025,Eats & Treats 25,Noida Extension,Healthy/Salads,4.1,338,548,Yes
+RES_026,Eats & Treats 26,Sector 137,Mughlai,3.1,11,1176,No
+RES_027,Eats & Treats 27,Sector 76,Desserts,3.1,64,1091,No
+RES_028,Eats & Treats 28,Noida Extension,Healthy/Salads,3.8,88,582,Yes
+RES_029,Eats & Treats 29,Sector 76,Desserts,4.4,10,813,No
+RES_030,Eats & Treats 30,Sector 50,North Indian,3.0,195,1099,No
+RES_031,Eats & Treats 31,Sector 62,North Indian,3.2,300,1169,Yes
+RES_032,Eats & Treats 32,Sector 18,Continental/Café,3.6,45,978,Yes
+RES_033,Eats & Treats 33,Sector 62,Continental/Café,4.5,431,584,No
+RES_034,Eats & Treats 34,Sector 76,Desserts,3.8,118,1151,Yes
+RES_035,Eats & Treats 35,Noida Extension,South Indian,3.5,353,865,No
+RES_036,Eats & Treats 36,Sector 50,Healthy/Salads,3.6,136,430,Yes
+RES_037,Eats & Treats 37,Sector 137,North Indian,3.8,127,802,Yes
+RES_038,Eats & Treats 38,Sector 18,North Indian,4.0,40,434,Yes
+RES_039,Eats & Treats 39,Sector 18,Desserts,3.4,273,443,No
+RES_040,Eats & Treats 40,Noida Extension,Mughlai,3.2,77,940,No
+RES_041,Eats & Treats 41,Sector 62,Desserts,3.6,218,394,Yes
+RES_042,Eats & Treats 42,Sector 18,Continental/Café,3.5,226,620,No
+RES_043,Eats & Treats 43,Noida Extension,North Indian,3.9,340,300,Yes
+RES_044,Eats & Treats 44,Sector 50,Continental/Café,3.4,65,454,Yes
+RES_045,Eats & Treats 45,Sector 62,Healthy/Salads,4.5,366,593,No
+RES_046,Eats & Treats 46,Sector 50,Chinese,4.3,48,653,Yes
+RES_047,Eats & Treats 47,Sector 18,Continental/Café,4.5,17,1192,Yes
+RES_048,Eats & Treats 48,Sector 62,Chinese,3.5,256,418,No
+RES_049,Eats & Treats 49,Sector 18,Chinese,3.4,209,471,No
+RES_050,Eats & Treats 50,Sector 137,Mughlai,4.0,384,1002,No
+RES_051,Eats & Treats 51,Sector 62,Chinese,3.3,39,793,Yes
+RES_052,Eats & Treats 52,Noida Extension,South Indian,2.9,309,688,Yes
+RES_053,Eats & Treats 53,Sector 18,Healthy/Salads,2.9,105,270,Yes
+RES_054,Eats & Treats 54,Noida Extension,Desserts,3.2,71,1164,Yes
+RES_055,Eats & Treats 55,Sector 76,Healthy/Salads,2.9,51,629,No
+RES_056,Eats & Treats 56,Sector 137,Chinese,3.9,170,444,No
+RES_057,Eats & Treats 57,Sector 50,Chinese,3.9,163,668,No
+RES_058,Eats & Treats 58,Sector 18,North Indian,3.6,298,302,Yes
+RES_059,Eats & Treats 59,Sector 76,Chinese,3.7,77,1155,No
+RES_060,Eats & Treats 60,Sector 18,Chinese,3.4,90,648,No
+RES_061,Eats & Treats 61,Sector 76,Desserts,3.9,14,883,No
+RES_062,Eats & Treats 62,Noida Extension,North Indian,4.4,78,470,Yes
+RES_063,Eats & Treats 63,Sector 18,Continental/Café,3.7,149,488,Yes
+RES_064,Eats & Treats 64,Noida Extension,South Indian,3.1,334,1073,No
+RES_065,Eats & Treats 65,Sector 76,Mughlai,3.2,36,294,No
+RES_066,Eats & Treats 66,Sector 137,North Indian,2.8,76,852,No
+RES_067,Eats & Treats 67,Sector 62,Continental/Café,4.5,511,718,Yes
+RES_068,Eats & Treats 68,Sector 18,North Indian,4.4,363,1125,Yes
+RES_069,Eats & Treats 69,Sector 76,North Indian,4.2,308,765,Yes
+RES_070,Eats & Treats 70,Sector 50,Chinese,2.9,196,1120,Yes
+RES_071,Eats & Treats 71,Sector 137,Chinese,4.0,351,305,No
+RES_072,Eats & Treats 72,Sector 76,Desserts,3.5,327,967,Yes
+RES_073,Eats & Treats 73,Sector 62,Desserts,3.1,100,1102,No
+RES_074,Eats & Treats 74,Sector 18,Chinese,4.1,180,1001,No
+RES_075,Eats & Treats 75,Noida Extension,Desserts,4.0,137,473,Yes
+RES_076,Eats & Treats 76,Noida Extension,North Indian,3.5,29,1079,No
+RES_077,Eats & Treats 77,Sector 62,Chinese,4.2,245,558,No
+RES_078,Eats & Treats 78,Sector 62,Chinese,2.8,108,608,No
+RES_079,Eats & Treats 79,Sector 137,Desserts,2.9,152,559,No
+RES_080,Eats & Treats 80,Noida Extension,Desserts,3.7,24,318,No
+RES_081,Eats & Treats 81,Sector 62,Healthy/Salads,4.8,285,519,Yes
+RES_082,Eats & Treats 82,Sector 76,Mughlai,3.4,170,646,Yes
+RES_083,Eats & Treats 83,Sector 50,Healthy/Salads,3.1,32,925,No
+RES_084,Eats & Treats 84,Sector 18,Healthy/Salads,4.4,285,903,Yes
+RES_085,Eats & Treats 85,Sector 137,Mughlai,2.9,350,1142,No
+RES_086,Eats & Treats 86,Sector 76,South Indian,3.9,73,937,No
+RES_087,Eats & Treats 87,Sector 76,South Indian,3.9,177,612,No
+RES_088,Eats & Treats 88,Sector 76,Chinese,3.1,350,1162,No
+RES_089,Eats & Treats 89,Noida Extension,Continental/Café,4.3,325,782,No
+RES_090,Eats & Treats 90,Sector 50,Healthy/Salads,4.2,165,493,Yes
+RES_091,Eats & Treats 91,Sector 50,Desserts,3.8,345,529,No
+RES_092,Eats & Treats 92,Sector 50,Mughlai,3.9,271,684,Yes
+RES_093,Eats & Treats 93,Noida Extension,North Indian,3.3,349,848,No
+RES_094,Eats & Treats 94,Sector 18,Desserts,4.4,130,888,No
+RES_095,Eats & Treats 95,Sector 62,Desserts,3.1,22,247,Yes
+RES_096,Eats & Treats 96,Sector 50,Healthy/Salads,4.2,47,666,No
+RES_097,Eats & Treats 97,Noida Extension,Healthy/Salads,3.1,366,593,No
+RES_098,Eats & Treats 98,Sector 50,Chinese,3.1,362,205,Yes
+RES_099,Eats & Treats 99,Sector 50,Chinese,3.1,366,730,No
+RES_100,Eats & Treats 100,Sector 18,Healthy/Salads,3.2,72,667,Yes
+RES_101,Eats & Treats 101,Sector 50,Continental/Café,3.7,296,809,No
+RES_102,Eats & Treats 102,Sector 50,Healthy/Salads,4.2,268,636,No
+RES_103,Eats & Treats 103,Sector 62,Continental/Café,4.7,380,632,Yes
+RES_104,Eats & Treats 104,Noida Extension,South Indian,4.1,276,696,Yes
+RES_105,Eats & Treats 105,Sector 137,Mughlai,2.9,156,440,No
+RES_106,Eats & Treats 106,Sector 137,South Indian,4.3,51,341,Yes
+RES_107,Eats & Treats 107,Sector 62,Mughlai,4.0,371,419,Yes
+RES_108,Eats & Treats 108,Sector 50,Mughlai,3.4,248,625,Yes
+RES_109,Eats & Treats 109,Sector 62,Desserts,3.5,309,1168,Yes
+RES_110,Eats & Treats 110,Sector 76,Mughlai,3.6,190,505,No
+RES_111,Eats & Treats 111,Sector 50,Healthy/Salads,4.1,289,1019,Yes
+RES_112,Eats & Treats 112,Sector 50,Chinese,3.3,258,229,No
+RES_113,Eats & Treats 113,Sector 137,Continental/Café,4.6,357,870,Yes
+RES_114,Eats & Treats 114,Sector 50,Chinese,4.5,283,227,No
+RES_115,Eats & Treats 115,Sector 76,Healthy/Salads,3.9,52,858,No
+RES_116,Eats & Treats 116,Sector 62,Desserts,3.6,35,466,No
+RES_117,Eats & Treats 117,Sector 137,Chinese,3.6,182,979,No
+RES_118,Eats & Treats 118,Sector 137,Desserts,4.4,225,458,Yes
+RES_119,Eats & Treats 119,Sector 50,North Indian,4.1,36,1174,No
+RES_120,Eats & Treats 120,Sector 62,Continental/Café,4.3,483,520,Yes
+RES_121,Eats & Treats 121,Sector 62,Chinese,4.2,328,356,Yes
+RES_122,Eats & Treats 122,Sector 62,Mughlai,3.9,298,1170,Yes
+RES_123,Eats & Treats 123,Sector 50,Continental/Café,3.2,198,371,Yes
+RES_124,Eats & Treats 124,Sector 62,South Indian,3.0,23,1151,No
+RES_125,Eats & Treats 125,Sector 76,Continental/Café,4.3,202,606,Yes
+RES_126,Eats & Treats 126,Sector 18,Healthy/Salads,4.0,331,448,Yes
+RES_127,Eats & Treats 127,Noida Extension,Desserts,3.3,360,814,Yes
+RES_128,Eats & Treats 128,Sector 76,Desserts,2.9,282,638,No
+RES_129,Eats & Treats 129,Sector 18,Healthy/Salads,3.9,16,1069,No
+RES_130,Eats & Treats 130,Sector 50,North Indian,3.5,195,850,No
+RES_131,Eats & Treats 131,Noida Extension,Chinese,3.5,385,734,No
+RES_132,Eats & Treats 132,Sector 76,Desserts,4.4,257,676,No
+RES_133,Eats & Treats 133,Noida Extension,Healthy/Salads,3.3,135,1050,Yes
+RES_134,Eats & Treats 134,Sector 137,Mughlai,3.2,247,783,No
+RES_135,Eats & Treats 135,Sector 137,North Indian,3.6,176,386,No
+RES_136,Eats & Treats 136,Sector 62,South Indian,4.2,184,486,No
+RES_137,Eats & Treats 137,Sector 76,North Indian,3.7,107,287,Yes
+RES_138,Eats & Treats 138,Noida Extension,Mughlai,3.6,398,446,No
+RES_139,Eats & Treats 139,Noida Extension,Continental/Café,3.6,18,295,No
+RES_140,Eats & Treats 140,Sector 62,Mughlai,4.0,166,879,No
+RES_141,Eats & Treats 141,Sector 50,Healthy/Salads,3.7,227,963,No
+RES_142,Eats & Treats 142,Sector 137,Continental/Café,4.5,306,628,Yes
+RES_143,Eats & Treats 143,Sector 18,Continental/Café,3.1,71,960,Yes
+RES_144,Eats & Treats 144,Sector 62,Chinese,4.1,151,941,No
+RES_145,Eats & Treats 145,Sector 18,Desserts,3.1,126,569,Yes
+RES_146,Eats & Treats 146,Sector 137,North Indian,4.0,74,480,Yes
+RES_147,Eats & Treats 147,Sector 18,Healthy/Salads,3.3,74,853,No
+RES_148,Eats & Treats 148,Sector 18,Desserts,2.8,155,680,No
+RES_149,Eats & Treats 149,Sector 50,South Indian,3.1,36,458,No
+RES_150,Eats & Treats 150,Sector 18,Desserts,2.9,261,275,Yes
+RES_151,Eats & Treats 151,Sector 62,Chinese,4.2,165,287,Yes
+RES_152,Eats & Treats 152,Sector 18,Healthy/Salads,4.1,320,810,Yes
+RES_153,Eats & Treats 153,Sector 76,Mughlai,3.6,236,504,No
+RES_154,Eats & Treats 154,Sector 137,Healthy/Salads,4.6,462,878,Yes
+RES_155,Eats & Treats 155,Sector 62,Continental/Café,4.4,488,541,Yes
+RES_156,Eats & Treats 156,Sector 62,Chinese,3.7,90,202,No
+RES_157,Eats & Treats 157,Sector 50,Continental/Café,3.8,159,233,Yes
+RES_158,Eats & Treats 158,Sector 137,Continental/Café,4.4,590,732,Yes
+RES_159,Eats & Treats 159,Noida Extension,Chinese,4.4,330,803,Yes
+RES_160,Eats & Treats 160,Sector 50,North Indian,3.7,341,352,No
+RES_161,Eats & Treats 161,Sector 62,North Indian,2.9,167,809,No
+RES_162,Eats & Treats 162,Sector 50,North Indian,3.6,165,916,No
+RES_163,Eats & Treats 163,Sector 137,Healthy/Salads,4.6,374,541,Yes
+RES_164,Eats & Treats 164,Sector 50,Continental/Café,3.3,138,226,Yes
+RES_165,Eats & Treats 165,Sector 62,Continental/Café,4.7,444,800,Yes
+RES_166,Eats & Treats 166,Noida Extension,Desserts,3.3,30,981,Yes
+RES_167,Eats & Treats 167,Sector 50,Healthy/Salads,3.9,152,385,No
+RES_168,Eats & Treats 168,Noida Extension,Desserts,3.6,56,681,No
+RES_169,Eats & Treats 169,Sector 50,South Indian,3.3,63,1078,Yes
+RES_170,Eats & Treats 170,Sector 137,Mughlai,4.0,157,878,No
+RES_171,Eats & Treats 171,Sector 76,North Indian,3.6,171,458,No
+RES_172,Eats & Treats 172,Sector 18,Desserts,3.5,273,1044,Yes
+RES_173,Eats & Treats 173,Noida Extension,Desserts,3.7,221,255,Yes
+RES_174,Eats & Treats 174,Sector 76,South Indian,3.9,265,840,No
+RES_175,Eats & Treats 175,Sector 18,Chinese,3.3,77,1149,No
+RES_176,Eats & Treats 176,Sector 50,Continental/Café,3.6,24,1196,Yes
+RES_177,Eats & Treats 177,Noida Extension,Chinese,3.3,17,765,No
+RES_178,Eats & Treats 178,Sector 18,Chinese,4.5,68,672,Yes
+RES_179,Eats & Treats 179,Noida Extension,Desserts,3.1,376,498,No
+RES_180,Eats & Treats 180,Sector 50,Desserts,3.6,251,449,No
+RES_181,Eats & Treats 181,Sector 76,Chinese,3.5,316,720,Yes
+RES_182,Eats & Treats 182,Sector 18,South Indian,4.1,222,548,No
+RES_183,Eats & Treats 183,Sector 18,South Indian,4.0,310,793,No
+RES_184,Eats & Treats 184,Sector 62,Mughlai,3.7,186,540,No
+RES_185,Eats & Treats 185,Sector 50,South Indian,4.3,367,444,No
+RES_186,Eats & Treats 186,Sector 62,Desserts,4.1,32,525,No
+RES_187,Eats & Treats 187,Noida Extension,Desserts,3.4,349,1011,Yes
+RES_188,Eats & Treats 188,Sector 50,North Indian,3.0,312,539,Yes
+RES_189,Eats & Treats 189,Sector 50,North Indian,3.7,243,215,Yes
+RES_190,Eats & Treats 190,Sector 50,Desserts,3.9,89,276,No
+RES_191,Eats & Treats 191,Sector 137,South Indian,3.9,213,865,Yes
+RES_192,Eats & Treats 192,Sector 137,Desserts,3.9,283,589,No
+RES_193,Eats & Treats 193,Noida Extension,Continental/Café,4.3,259,1093,Yes
+RES_194,Eats & Treats 194,Sector 76,North Indian,3.2,360,1143,No
+RES_195,Eats & Treats 195,Sector 62,Continental/Café,4.3,200,889,Yes
+RES_196,Eats & Treats 196,Sector 50,Chinese,4.0,24,247,No
+RES_197,Eats & Treats 197,Sector 18,South Indian,3.4,230,349,Yes
+RES_198,Eats & Treats 198,Sector 76,Mughlai,3.8,102,374,Yes
+RES_199,Eats & Treats 199,Sector 18,Healthy/Salads,4.3,327,899,Yes
+RES_200,Eats & Treats 200,Sector 50,Healthy/Salads,3.0,246,853,No
+RES_201,Eats & Treats 201,Sector 50,South Indian,3.9,248,1122,No
+RES_202,Eats & Treats 202,Noida Extension,Healthy/Salads,3.1,236,1167,No
+RES_203,Eats & Treats 203,Sector 76,South Indian,3.9,227,906,No
+RES_204,Eats & Treats 204,Sector 50,Desserts,3.3,206,1073,No
+RES_205,Eats & Treats 205,Sector 18,Chinese,3.4,193,788,No
+RES_206,Eats & Treats 206,Noida Extension,South Indian,2.8,347,605,No
+RES_207,Eats & Treats 207,Sector 18,Healthy/Salads,4.3,391,1196,Yes
+RES_208,Eats & Treats 208,Sector 76,Continental/Café,3.6,156,994,Yes
+RES_209,Eats & Treats 209,Sector 76,Desserts,3.4,335,394,No
+RES_210,Eats & Treats 210,Noida Extension,Desserts,4.0,347,897,Yes
+RES_211,Eats & Treats 211,Noida Extension,North Indian,4.3,340,240,No
+RES_212,Eats & Treats 212,Sector 50,North Indian,3.8,384,334,Yes
+RES_213,Eats & Treats 213,Sector 137,South Indian,4.1,99,405,Yes
+RES_214,Eats & Treats 214,Sector 76,South Indian,3.7,149,1050,Yes
+RES_215,Eats & Treats 215,Sector 137,Desserts,4.4,161,964,No
+RES_216,Eats & Treats 216,Sector 18,Mughlai,4.4,82,972,Yes
+RES_217,Eats & Treats 217,Noida Extension,Continental/Café,3.9,213,1190,No
+RES_218,Eats & Treats 218,Sector 18,Desserts,3.5,145,749,Yes
+RES_219,Eats & Treats 219,Sector 50,South Indian,3.9,354,468,No
+RES_220,Eats & Treats 220,Noida Extension,South Indian,3.0,129,682,Yes
+RES_221,Eats & Treats 221,Sector 76,Healthy/Salads,3.4,322,426,Yes
+RES_222,Eats & Treats 222,Noida Extension,Desserts,3.6,368,509,No
+RES_223,Eats & Treats 223,Sector 18,Chinese,2.9,29,511,No
+RES_224,Eats & Treats 224,Sector 18,North Indian,3.2,285,338,No
+RES_225,Eats & Treats 225,Sector 50,South Indian,3.9,390,913,No
+RES_226,Eats & Treats 226,Sector 76,Continental/Café,4.0,222,870,Yes
+RES_227,Eats & Treats 227,Sector 50,Healthy/Salads,3.5,153,233,No
+RES_228,Eats & Treats 228,Sector 62,Mughlai,3.6,130,1075,No
+RES_229,Eats & Treats 229,Sector 18,Continental/Café,3.4,340,567,Yes
+RES_230,Eats & Treats 230,Sector 50,South Indian,3.1,72,1171,No
+RES_231,Eats & Treats 231,Sector 18,Continental/Café,3.2,337,811,Yes
+RES_232,Eats & Treats 232,Sector 18,Desserts,3.4,74,1005,Yes
+RES_233,Eats & Treats 233,Sector 18,Desserts,4.1,116,800,Yes
+RES_234,Eats & Treats 234,Sector 62,South Indian,4.1,315,202,No
+RES_235,Eats & Treats 235,Sector 62,Chinese,3.7,99,312,Yes
+RES_236,Eats & Treats 236,Sector 62,North Indian,3.4,131,802,No
+RES_237,Eats & Treats 237,Sector 18,Chinese,3.3,74,959,No
+RES_238,Eats & Treats 238,Sector 76,North Indian,4.1,253,659,No
+RES_239,Eats & Treats 239,Sector 76,Healthy/Salads,3.0,267,426,Yes
+RES_240,Eats & Treats 240,Noida Extension,Desserts,4.3,347,733,No
+RES_241,Eats & Treats 241,Sector 50,Continental/Café,4.4,41,690,No
+RES_242,Eats & Treats 242,Sector 50,Continental/Café,3.0,374,1131,No
+RES_243,Eats & Treats 243,Sector 18,North Indian,3.3,85,267,Yes
+RES_244,Eats & Treats 244,Sector 137,Healthy/Salads,4.6,430,864,No
+RES_245,Eats & Treats 245,Sector 50,Healthy/Salads,3.7,242,717,No
+RES_246,Eats & Treats 246,Sector 18,Desserts,4.0,345,866,Yes
+RES_247,Eats & Treats 247,Sector 50,Mughlai,4.3,221,547,No
+RES_248,Eats & Treats 248,Sector 50,Mughlai,4.0,170,637,No
+RES_249,Eats & Treats 249,Noida Extension,South Indian,3.4,88,903,No
+RES_250,Eats & Treats 250,Sector 18,North Indian,4.2,57,642,Yes
+RES_251,Eats & Treats 251,Noida Extension,Continental/Café,3.4,76,769,Yes
+RES_252,Eats & Treats 252,Sector 76,Healthy/Salads,3.8,353,325,No
+RES_253,Eats & Treats 253,Sector 137,Desserts,3.9,394,633,Yes
+RES_254,Eats & Treats 254,Sector 137,Healthy/Salads,4.5,203,795,Yes
+RES_255,Eats & Treats 255,Sector 62,Continental/Café,4.5,583,555,No
+RES_256,Eats & Treats 256,Sector 76,South Indian,3.0,152,787,Yes
+RES_257,Eats & Treats 257,Sector 50,Desserts,3.8,328,828,Yes
+RES_258,Eats & Treats 258,Sector 76,Continental/Café,4.2,146,229,Yes
+RES_259,Eats & Treats 259,Sector 137,Continental/Café,4.7,323,679,Yes
+RES_260,Eats & Treats 260,Sector 62,Desserts,3.0,346,610,Yes
+RES_261,Eats & Treats 261,Sector 62,Continental/Café,4.6,165,546,Yes
+RES_262,Eats & Treats 262,Sector 50,Mughlai,3.6,90,578,No
+RES_263,Eats & Treats 263,Noida Extension,South Indian,4.1,300,810,Yes
+RES_264,Eats & Treats 264,Sector 18,Chinese,3.1,326,250,Yes
+RES_265,Eats & Treats 265,Sector 137,Mughlai,3.9,258,821,No
+RES_266,Eats & Treats 266,Sector 50,South Indian,3.2,272,316,No
+RES_267,Eats & Treats 267,Sector 50,North Indian,3.3,357,807,No
+RES_268,Eats & Treats 268,Sector 76,Continental/Café,3.3,122,604,Yes
+RES_269,Eats & Treats 269,Sector 18,Chinese,3.3,118,985,Yes
+RES_270,Eats & Treats 270,Sector 137,South Indian,3.4,13,709,No
+RES_271,Eats & Treats 271,Sector 62,Chinese,3.4,370,435,No
+RES_272,Eats & Treats 272,Sector 18,Mughlai,4.3,31,646,Yes
+RES_273,Eats & Treats 273,Sector 50,North Indian,4.3,304,639,No
+RES_274,Eats & Treats 274,Noida Extension,Continental/Café,3.5,68,614,Yes
+RES_275,Eats & Treats 275,Sector 137,Chinese,4.2,326,671,No
+RES_276,Eats & Treats 276,Sector 18,Mughlai,4.2,134,646,No
+RES_277,Eats & Treats 277,Sector 76,North Indian,3.5,168,963,No
+RES_278,Eats & Treats 278,Sector 62,South Indian,4.1,49,722,Yes
+RES_279,Eats & Treats 279,Sector 76,Healthy/Salads,3.1,188,559,Yes
+RES_280,Eats & Treats 280,Sector 62,North Indian,3.0,111,377,Yes
+RES_281,Eats & Treats 281,Noida Extension,North Indian,3.1,331,705,No
+RES_282,Eats & Treats 282,Sector 76,Desserts,3.8,358,1146,No
+RES_283,Eats & Treats 283,Noida Extension,South Indian,3.1,44,680,No
+RES_284,Eats & Treats 284,Noida Extension,South Indian,4.2,312,257,No
+RES_285,Eats & Treats 285,Sector 76,North Indian,3.3,241,238,Yes
+RES_286,Eats & Treats 286,Sector 137,Desserts,3.3,340,1084,Yes
+RES_287,Eats & Treats 287,Sector 76,Healthy/Salads,3.7,246,794,Yes
+RES_288,Eats & Treats 288,Sector 50,Desserts,3.8,106,529,No
+RES_289,Eats & Treats 289,Sector 76,Chinese,4.4,240,305,No
+RES_290,Eats & Treats 290,Noida Extension,North Indian,3.7,98,240,Yes
+RES_291,Eats & Treats 291,Noida Extension,Mughlai,4.5,278,735,Yes
+RES_292,Eats & Treats 292,Sector 137,South Indian,4.4,208,618,No
+RES_293,Eats & Treats 293,Noida Extension,Healthy/Salads,2.9,333,862,No
+RES_294,Eats & Treats 294,Sector 18,South Indian,3.0,357,595,No
+RES_295,Eats & Treats 295,Sector 137,Continental/Café,4.7,458,576,No
+RES_296,Eats & Treats 296,Sector 18,Healthy/Salads,3.9,189,517,No
+RES_297,Eats & Treats 297,Sector 62,Healthy/Salads,4.7,193,658,No
+RES_298,Eats & Treats 298,Noida Extension,Desserts,3.4,75,886,Yes
+RES_299,Eats & Treats 299,Noida Extension,Continental/Café,3.5,195,218,No
+RES_300,Eats & Treats 300,Sector 137,Chinese,4.4,184,1170,No
+RES_301,Eats & Treats 301,Sector 62,Chinese,4.5,89,279,No
+RES_302,Eats & Treats 302,Sector 18,Healthy/Salads,4.1,388,1104,Yes
+RES_303,Eats & Treats 303,Noida Extension,South Indian,4.3,326,334,No
+RES_304,Eats & Treats 304,Sector 62,Chinese,3.1,364,989,Yes
+RES_305,Eats & Treats 305,Noida Extension,Mughlai,2.9,196,892,Yes
+RES_306,Eats & Treats 306,Sector 50,Healthy/Salads,3.3,393,1002,No
+RES_307,Eats & Treats 307,Sector 62,Healthy/Salads,4.4,564,740,Yes
+RES_308,Eats & Treats 308,Sector 137,Continental/Café,4.8,375,736,No
+RES_309,Eats & Treats 309,Sector 50,Healthy/Salads,3.7,92,1036,Yes
+RES_310,Eats & Treats 310,Sector 76,Chinese,4.3,36,856,No
+RES_311,Eats & Treats 311,Sector 137,Healthy/Salads,4.8,514,764,Yes
+RES_312,Eats & Treats 312,Sector 137,North Indian,4.1,149,660,Yes
+RES_313,Eats & Treats 313,Sector 50,North Indian,4.4,123,1036,No
+RES_314,Eats & Treats 314,Sector 137,North Indian,3.5,212,714,No
+RES_315,Eats & Treats 315,Sector 62,Mughlai,4.5,201,429,Yes
+RES_316,Eats & Treats 316,Sector 137,North Indian,4.2,342,543,Yes
+RES_317,Eats & Treats 317,Sector 62,North Indian,3.3,251,912,Yes
+RES_318,Eats & Treats 318,Noida Extension,Mughlai,3.6,12,1127,Yes
+RES_319,Eats & Treats 319,Sector 18,South Indian,3.2,86,761,No
+RES_320,Eats & Treats 320,Sector 18,Desserts,3.3,164,324,Yes
+RES_321,Eats & Treats 321,Sector 62,Mughlai,3.9,328,668,Yes
+RES_322,Eats & Treats 322,Sector 18,Desserts,4.3,315,748,Yes
+RES_323,Eats & Treats 323,Noida Extension,Healthy/Salads,3.8,377,347,No
+RES_324,Eats & Treats 324,Sector 50,North Indian,3.8,133,784,No
+RES_325,Eats & Treats 325,Sector 62,Continental/Café,4.6,418,684,Yes
+RES_326,Eats & Treats 326,Sector 76,Healthy/Salads,3.7,269,767,Yes
+RES_327,Eats & Treats 327,Sector 50,Desserts,3.6,335,596,No
+RES_328,Eats & Treats 328,Sector 137,Continental/Café,4.3,553,534,No
+RES_329,Eats & Treats 329,Sector 62,Continental/Café,4.6,203,895,No
+RES_330,Eats & Treats 330,Sector 62,North Indian,3.4,183,1033,Yes
+RES_331,Eats & Treats 331,Noida Extension,Mughlai,4.5,255,846,Yes
+RES_332,Eats & Treats 332,Sector 62,North Indian,4.0,244,237,No
+RES_333,Eats & Treats 333,Sector 62,North Indian,4.1,31,523,No
+RES_334,Eats & Treats 334,Sector 76,Mughlai,4.5,288,684,No
+RES_335,Eats & Treats 335,Sector 18,Desserts,3.9,156,565,Yes
+RES_336,Eats & Treats 336,Noida Extension,South Indian,3.3,198,647,No
+RES_337,Eats & Treats 337,Noida Extension,Mughlai,4.3,207,547,Yes
+RES_338,Eats & Treats 338,Sector 50,Continental/Café,3.6,275,473,Yes
+RES_339,Eats & Treats 339,Noida Extension,Mughlai,2.9,318,1042,Yes
+RES_340,Eats & Treats 340,Sector 76,South Indian,3.3,50,535,No
+RES_341,Eats & Treats 341,Sector 137,Mughlai,3.8,228,370,No
+RES_342,Eats & Treats 342,Sector 137,Mughlai,2.9,190,829,No
+RES_343,Eats & Treats 343,Sector 137,Continental/Café,4.8,179,538,No
+RES_344,Eats & Treats 344,Sector 137,Healthy/Salads,4.7,497,581,Yes
+RES_345,Eats & Treats 345,Sector 62,Desserts,3.8,234,235,Yes
+RES_346,Eats & Treats 346,Sector 18,Chinese,4.1,197,570,No
+RES_347,Eats & Treats 347,Sector 76,North Indian,3.8,357,660,No
+RES_348,Eats & Treats 348,Sector 137,Mughlai,4.1,303,340,No
+RES_349,Eats & Treats 349,Sector 50,South Indian,3.9,137,1183,Yes
+RES_350,Eats & Treats 350,Sector 18,Continental/Café,3.1,275,596,Yes
+RES_351,Eats & Treats 351,Sector 137,Desserts,3.2,238,419,No
+RES_352,Eats & Treats 352,Noida Extension,Mughlai,3.1,79,1073,Yes
+RES_353,Eats & Treats 353,Sector 50,Chinese,4.3,237,289,No
+RES_354,Eats & Treats 354,Noida Extension,South Indian,4.0,291,755,No
+RES_355,Eats & Treats 355,Sector 137,Desserts,3.1,373,1149,Yes
+RES_356,Eats & Treats 356,Sector 137,Healthy/Salads,4.4,252,571,Yes
+RES_357,Eats & Treats 357,Sector 50,North Indian,3.4,303,577,No
+RES_358,Eats & Treats 358,Sector 76,Chinese,3.8,54,267,No
+RES_359,Eats & Treats 359,Sector 50,Continental/Café,4.0,279,620,No
+RES_360,Eats & Treats 360,Sector 76,North Indian,3.0,172,857,Yes
+RES_361,Eats & Treats 361,Sector 50,Mughlai,4.0,186,331,Yes
+RES_362,Eats & Treats 362,Sector 62,Mughlai,3.7,38,1051,Yes
+RES_363,Eats & Treats 363,Sector 76,Chinese,3.3,92,530,Yes
+RES_364,Eats & Treats 364,Sector 137,Healthy/Salads,4.7,583,540,No
+RES_365,Eats & Treats 365,Sector 62,Continental/Café,4.8,290,564,No
+RES_366,Eats & Treats 366,Sector 76,Healthy/Salads,3.0,338,372,Yes
+RES_367,Eats & Treats 367,Sector 62,Continental/Café,4.6,459,672,Yes
+RES_368,Eats & Treats 368,Sector 18,North Indian,2.9,338,989,No
+RES_369,Eats & Treats 369,Noida Extension,Chinese,4.1,223,832,Yes
+RES_370,Eats & Treats 370,Sector 50,Continental/Café,3.7,338,1179,No
+RES_371,Eats & Treats 371,Sector 50,Chinese,4.2,360,615,No
+RES_372,Eats & Treats 372,Sector 50,North Indian,4.0,90,650,No
+RES_373,Eats & Treats 373,Sector 50,Mughlai,3.1,320,347,No
+RES_374,Eats & Treats 374,Noida Extension,South Indian,4.0,186,1198,No
+RES_375,Eats & Treats 375,Sector 62,Desserts,3.4,297,308,No
+RES_376,Eats & Treats 376,Sector 62,Mughlai,3.0,240,453,Yes
+RES_377,Eats & Treats 377,Sector 18,North Indian,3.3,206,1084,No
+RES_378,Eats & Treats 378,Sector 62,Desserts,4.3,177,1156,No
+RES_379,Eats & Treats 379,Sector 62,Desserts,3.1,273,678,No
+RES_380,Eats & Treats 380,Sector 137,Mughlai,2.8,211,717,No
+RES_381,Eats & Treats 381,Sector 62,Chinese,3.8,34,251,No
+RES_382,Eats & Treats 382,Sector 50,Healthy/Salads,4.3,344,888,No
+RES_383,Eats & Treats 383,Sector 137,Healthy/Salads,4.3,205,720,Yes
+RES_384,Eats & Treats 384,Sector 137,Continental/Café,4.5,356,687,Yes
+RES_385,Eats & Treats 385,Sector 50,North Indian,3.8,109,571,No
+RES_386,Eats & Treats 386,Sector 18,Mughlai,3.7,291,486,Yes
+RES_387,Eats & Treats 387,Sector 62,North Indian,3.5,183,771,No
+RES_388,Eats & Treats 388,Sector 62,Chinese,3.8,215,712,Yes
+RES_389,Eats & Treats 389,Sector 18,North Indian,3.0,180,1023,No
+RES_390,Eats & Treats 390,Sector 76,Mughlai,3.1,273,343,No
+RES_391,Eats & Treats 391,Sector 76,South Indian,3.1,325,957,No
+RES_392,Eats & Treats 392,Sector 76,South Indian,3.7,270,745,No
+RES_393,Eats & Treats 393,Noida Extension,Healthy/Salads,3.3,18,577,No
+RES_394,Eats & Treats 394,Noida Extension,North Indian,4.5,308,515,Yes
+RES_395,Eats & Treats 395,Sector 76,Mughlai,3.3,345,1001,Yes
+RES_396,Eats & Treats 396,Noida Extension,North Indian,3.8,97,736,No
+RES_397,Eats & Treats 397,Sector 62,Desserts,4.0,26,786,Yes
+RES_398,Eats & Treats 398,Sector 62,North Indian,3.5,224,355,No
+RES_399,Eats & Treats 399,Noida Extension,Chinese,3.5,323,1142,No
+RES_400,Eats & Treats 400,Noida Extension,Continental/Café,2.9,80,731,Yes
+RES_401,Eats & Treats 401,Sector 76,South Indian,4.5,254,738,No
+RES_402,Eats & Treats 402,Sector 137,Chinese,3.6,282,550,No
+RES_403,Eats & Treats 403,Noida Extension,Desserts,4.3,358,858,No
+RES_404,Eats & Treats 404,Sector 76,Mughlai,3.1,136,485,No
+RES_405,Eats & Treats 405,Sector 62,South Indian,4.1,370,412,No
+RES_406,Eats & Treats 406,Sector 137,Mughlai,3.4,379,480,No
+RES_407,Eats & Treats 407,Sector 18,Healthy/Salads,4.0,204,1117,No
+RES_408,Eats & Treats 408,Sector 137,Desserts,4.2,158,243,No
+RES_409,Eats & Treats 409,Noida Extension,North Indian,3.4,236,871,No
+RES_410,Eats & Treats 410,Noida Extension,Mughlai,3.2,285,477,No
+RES_411,Eats & Treats 411,Sector 62,North Indian,3.8,310,445,Yes
+RES_412,Eats & Treats 412,Sector 18,Continental/Café,4.3,125,853,Yes
+RES_413,Eats & Treats 413,Sector 18,North Indian,3.5,377,683,Yes
+RES_414,Eats & Treats 414,Noida Extension,Desserts,3.0,291,1151,Yes
+RES_415,Eats & Treats 415,Sector 50,Continental/Café,4.4,253,688,Yes
+RES_416,Eats & Treats 416,Sector 137,South Indian,3.3,40,1129,Yes
+RES_417,Eats & Treats 417,Noida Extension,Healthy/Salads,3.2,388,940,Yes
+RES_418,Eats & Treats 418,Sector 62,Mughlai,4.3,100,1156,Yes
+RES_419,Eats & Treats 419,Sector 50,Desserts,3.6,393,1185,No
+RES_420,Eats & Treats 420,Sector 18,North Indian,3.3,318,309,No
+RES_421,Eats & Treats 421,Sector 137,Mughlai,4.5,288,736,No
+RES_422,Eats & Treats 422,Sector 62,Desserts,3.7,149,397,Yes
+RES_423,Eats & Treats 423,Sector 137,Chinese,4.0,341,463,Yes
+RES_424,Eats & Treats 424,Sector 18,Continental/Café,3.4,161,781,Yes
+RES_425,Eats & Treats 425,Sector 62,Healthy/Salads,4.7,357,718,No
+RES_426,Eats & Treats 426,Sector 18,Mughlai,3.9,104,343,No
+RES_427,Eats & Treats 427,Sector 137,Chinese,2.8,206,441,No
+RES_428,Eats & Treats 428,Sector 137,South Indian,3.3,380,786,Yes
+RES_429,Eats & Treats 429,Sector 137,Continental/Café,4.5,270,531,Yes
+RES_430,Eats & Treats 430,Sector 50,South Indian,3.1,361,714,No
+RES_431,Eats & Treats 431,Noida Extension,North Indian,3.9,161,576,Yes
+RES_432,Eats & Treats 432,Sector 62,Chinese,3.6,242,965,No
+RES_433,Eats & Treats 433,Sector 50,Continental/Café,3.7,251,975,Yes
+RES_434,Eats & Treats 434,Sector 62,Continental/Café,4.7,597,541,No
+RES_435,Eats & Treats 435,Sector 76,Continental/Café,3.4,298,314,Yes
+RES_436,Eats & Treats 436,Sector 76,Healthy/Salads,3.1,284,353,Yes
+RES_437,Eats & Treats 437,Sector 137,Desserts,3.7,69,896,Yes
+RES_438,Eats & Treats 438,Noida Extension,Healthy/Salads,3.6,271,656,Yes
+RES_439,Eats & Treats 439,Sector 50,Chinese,3.7,243,777,Yes
+RES_440,Eats & Treats 440,Sector 76,Mughlai,3.9,167,940,Yes
+RES_441,Eats & Treats 441,Sector 50,South Indian,4.2,391,423,Yes
+RES_442,Eats & Treats 442,Sector 18,Mughlai,3.4,42,754,Yes
+RES_443,Eats & Treats 443,Sector 18,Mughlai,2.9,219,384,Yes
+RES_444,Eats & Treats 444,Noida Extension,Continental/Café,3.9,225,583,No
+RES_445,Eats & Treats 445,Sector 50,Desserts,4.4,203,584,Yes
+RES_446,Eats & Treats 446,Noida Extension,Continental/Café,4.3,78,869,No
+RES_447,Eats & Treats 447,Sector 18,Chinese,4.5,211,741,Yes
+RES_448,Eats & Treats 448,Noida Extension,Chinese,4.2,397,223,No
+RES_449,Eats & Treats 449,Sector 50,Continental/Café,4.0,227,744,No
+RES_450,Eats & Treats 450,Sector 62,Chinese,3.6,89,482,Yes
+RES_451,Eats & Treats 451,Noida Extension,Desserts,3.0,348,629,Yes
+RES_452,Eats & Treats 452,Sector 62,Chinese,2.9,314,234,No
+RES_453,Eats & Treats 453,Sector 76,Continental/Café,4.0,34,450,Yes
+RES_454,Eats & Treats 454,Sector 50,Mughlai,3.2,121,972,Yes
+RES_455,Eats & Treats 455,Sector 62,Healthy/Salads,4.8,269,874,No
+RES_456,Eats & Treats 456,Sector 76,Healthy/Salads,4.1,174,442,No
+RES_457,Eats & Treats 457,Sector 62,Continental/Café,4.6,361,653,No
+RES_458,Eats & Treats 458,Sector 18,Healthy/Salads,4.4,386,1133,Yes
+RES_459,Eats & Treats 459,Noida Extension,Continental/Café,3.5,263,248,No
+RES_460,Eats & Treats 460,Noida Extension,Continental/Café,3.4,278,526,No
+RES_461,Eats & Treats 461,Sector 50,Chinese,3.3,104,972,No
+RES_462,Eats & Treats 462,Sector 62,Desserts,3.2,372,347,No
+RES_463,Eats & Treats 463,Sector 18,Healthy/Salads,3.5,223,770,Yes
+RES_464,Eats & Treats 464,Sector 50,Chinese,3.2,179,862,Yes
+RES_465,Eats & Treats 465,Sector 50,Desserts,3.4,284,941,Yes
+RES_466,Eats & Treats 466,Sector 18,South Indian,3.4,319,817,Yes
+RES_467,Eats & Treats 467,Sector 18,Chinese,4.2,310,941,Yes
+RES_468,Eats & Treats 468,Sector 50,Chinese,4.3,180,510,Yes
+RES_469,Eats & Treats 469,Sector 62,Chinese,4.4,70,964,No
+RES_470,Eats & Treats 470,Sector 62,Continental/Café,4.6,254,703,Yes
+RES_471,Eats & Treats 471,Sector 76,South Indian,4.1,204,677,No
+RES_472,Eats & Treats 472,Sector 137,South Indian,3.4,264,677,Yes
+RES_473,Eats & Treats 473,Noida Extension,Mughlai,4.1,173,1136,Yes
+RES_474,Eats & Treats 474,Sector 137,South Indian,3.5,298,1084,Yes
+RES_475,Eats & Treats 475,Noida Extension,Chinese,2.8,293,1157,No
+RES_476,Eats & Treats 476,Sector 137,Chinese,3.1,127,588,Yes
+RES_477,Eats & Treats 477,Sector 50,Healthy/Salads,3.9,360,545,No
+RES_478,Eats & Treats 478,Sector 50,Continental/Café,3.9,261,671,Yes
+RES_479,Eats & Treats 479,Noida Extension,Desserts,3.4,81,937,No
+RES_480,Eats & Treats 480,Sector 62,Healthy/Salads,4.8,180,768,Yes
+RES_481,Eats & Treats 481,Sector 18,Desserts,3.9,13,622,Yes
+RES_482,Eats & Treats 482,Noida Extension,Chinese,2.9,87,209,Yes
+RES_483,Eats & Treats 483,Sector 76,Mughlai,3.4,326,853,No
+RES_484,Eats & Treats 484,Noida Extension,Mughlai,2.8,282,764,No
+RES_485,Eats & Treats 485,Sector 18,North Indian,3.7,150,748,No
+RES_486,Eats & Treats 486,Sector 18,Healthy/Salads,4.2,355,640,Yes
+RES_487,Eats & Treats 487,Sector 18,North Indian,3.7,133,396,No
+RES_488,Eats & Treats 488,Sector 137,South Indian,4.2,50,582,No
+RES_489,Eats & Treats 489,Sector 50,Healthy/Salads,3.2,366,431,No
+RES_490,Eats & Treats 490,Noida Extension,Desserts,4.2,344,1078,Yes
+RES_491,Eats & Treats 491,Sector 18,Mughlai,3.4,292,687,Yes
+RES_492,Eats & Treats 492,Noida Extension,North Indian,4.0,52,711,No
+RES_493,Eats & Treats 493,Noida Extension,Desserts,3.4,58,1116,Yes
+RES_494,Eats & Treats 494,Sector 62,Chinese,4.3,364,1108,No
+RES_495,Eats & Treats 495,Sector 137,North Indian,4.4,360,1147,No
+RES_496,Eats & Treats 496,Sector 76,Healthy/Salads,3.9,101,1151,No
+RES_497,Eats & Treats 497,Sector 18,Chinese,3.8,395,1040,No
+RES_498,Eats & Treats 498,Sector 18,South Indian,3.1,133,780,No
+RES_499,Eats & Treats 499,Noida Extension,Healthy/Salads,3.4,396,957,Yes
+RES_500,Eats & Treats 500,Noida Extension,Continental/Café,2.9,391,1197,No
